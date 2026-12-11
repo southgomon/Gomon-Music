@@ -1,4 +1,5 @@
 [
+  {"name": "Anaztasia - Golden Brown", "file": "Anaztasia-Golden-Brow.mp3", "default": true},
   {"name": "Billie Eilish - Wildflower", "file": "Billie-Eilish-WildFlower.mp3"},
   {"name": "Cry - Cigarettes", "file": "Cry-Cigarettes.mp3"},
   {"name": "Dj Comin", "file": "DJ-Comin.mp3"},
@@ -6,7 +7,7 @@
   {"name": "Dj Salah", "file": "DJ-Salah.mp3"},
   {"name": "Dj Temanku Pada Jahat", "file": "DJ-Temanku-Pada-Jahat.mp3"},
   {"name": "Hoobastank - The Reason", "file": "Hoobastank-The-Reason.mp3"},
-  {"name": "Indila - Love Story", "file": "Indila-Love-Story.mp3", "default": true},
+  {"name": "Indila - Love Story", "file": "Indila-Love-Story.mp3"},
   {"name": "Last Child - Bernapas Tanpamu", "file": "Last-Child-Bernapas-Tanpamu.mp3"},
   {"name": "Last Child - Duka", "file": "Last-Child-Duka.mp3"},
   {"name": "Neck Deep - December", "file": "Neck-Deep-December.mp3"},
